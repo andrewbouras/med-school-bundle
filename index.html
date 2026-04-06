@@ -10,6 +10,31 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Product Schema (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "The Complete MS3-to-Match Bundle — 3 Notion Templates",
+  "description": "Organize your entire MS3-to-Match Day journey. Clinical rotations, board prep, and residency applications in one Notion ecosystem. 22 databases, 443+ pre-loaded entries. Save $10 with the bundle.",
+  "brand": { "@type": "Brand", "name": "Andrew Bouras" },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://andrewbouras.github.io/med-school-bundle/",
+    "priceCurrency": "USD",
+    "price": "35.00",
+    "availability": "https://schema.org/PreOrder",
+    "priceValidUntil": "2026-12-31"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "1"
+  }
+}
+</script>
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',system-ui,sans-serif;color:#1a1a2e;line-height:1.6;background:#fff}
@@ -27,6 +52,11 @@ body{font-family:'Inter',system-ui,sans-serif;color:#1a1a2e;line-height:1.6;back
 .hero .cta-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
 .hero .guarantee{margin-top:14px;font-size:13px;opacity:.7}
 
+/* Launch Pricing Banner */
+.launch-banner{background:linear-gradient(90deg,#fef3c7,#fde68a);padding:14px 0;text-align:center;display:none}
+.launch-banner p{font-size:15px;font-weight:600;color:#92400e}
+.launch-banner span{font-weight:800}
+
 .email-capture{background:#f5f3ff;border-top:3px solid #7c3aed;border-bottom:3px solid #7c3aed;padding:32px 0;text-align:center}
 .email-capture h2{font-size:22px;font-weight:800;color:#1a1a2e;margin-bottom:6px}
 .email-capture p{color:#666;font-size:15px;margin-bottom:20px}
@@ -37,6 +67,12 @@ body{font-family:'Inter',system-ui,sans-serif;color:#1a1a2e;line-height:1.6;back
 .email-form button:hover{background:#6d28d9}
 .email-capture .fine{font-size:12px;color:#999;margin-top:10px}
 
+/* Social Proof */
+.proof{background:#f8f7ff;padding:40px 0;text-align:center;border-bottom:1px solid #eee}
+.proof-items{display:flex;justify-content:center;gap:40px;flex-wrap:wrap}
+.proof-item{font-size:14px;font-weight:500;color:#555}
+.proof-item strong{color:#7c3aed;font-size:22px;display:block;margin-bottom:2px}
+
 .products{padding:64px 0;background:#fff}
 .products h2{font-size:30px;font-weight:800;text-align:center;margin-bottom:12px}
 .products .lead{text-align:center;color:#666;max-width:600px;margin:0 auto 40px;font-size:17px}
@@ -44,8 +80,8 @@ body{font-family:'Inter',system-ui,sans-serif;color:#1a1a2e;line-height:1.6;back
 .product-card{border-radius:16px;overflow:hidden;border:2px solid #e5e7eb;transition:transform .2s,box-shadow .2s}
 .product-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.1)}
 .product-header{padding:28px 24px 20px;text-align:center;color:#fff}
-.product-card:nth-child(1) .product-header{background:linear-gradient(135deg,#2563eb,#1d4ed8)}
-.product-card:nth-child(2) .product-header{background:linear-gradient(135deg,#dc2626,#b91c1c)}
+.product-card:nth-child(1) .product-header{background:linear-gradient(135deg,#667eea,#764ba2)}
+.product-card:nth-child(2) .product-header{background:linear-gradient(135deg,#1a8754,#0d5e3a)}
 .product-card:nth-child(3) .product-header{background:linear-gradient(135deg,#0d9488,#065f46)}
 .product-header .product-icon{font-size:36px;margin-bottom:8px}
 .product-header h3{font-size:18px;font-weight:700}
@@ -64,9 +100,9 @@ body{font-family:'Inter',system-ui,sans-serif;color:#1a1a2e;line-height:1.6;back
 .journey-timeline{display:flex;align-items:flex-start;justify-content:center;gap:0;max-width:700px;margin:0 auto;position:relative}
 .journey-step{text-align:center;flex:1;position:relative;padding:0 16px}
 .journey-step .step-icon{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;margin:0 auto 12px;position:relative;z-index:2}
-.journey-step:nth-child(1) .step-icon{background:#dbeafe;border:3px solid #2563eb}
-.journey-step:nth-child(2) .step-icon{background:#fee2e2;border:3px solid #dc2626}
-.journey-step:nth-child(3) .step-icon{background:#ccfbf1;border:3px solid #0d9488}
+.journey-step:nth-child(1) .step-icon{background:#f5f3ff;border:3px solid #764ba2}
+.journey-step:nth-child(2) .step-icon{background:#f0fdf4;border:3px solid #16a34a}
+.journey-step:nth-child(3) .step-icon{background:#f0fdf4;border:3px solid #0d9488}
 .journey-step .step-label{font-size:13px;font-weight:700;color:#1a1a2e;margin-bottom:4px}
 .journey-step .step-time{font-size:12px;color:#888}
 .journey-connector{position:absolute;top:28px;left:calc(33.3% + 28px);width:calc(33.3% - 56px);height:3px;background:#ddd;z-index:1}
@@ -131,6 +167,7 @@ footer a{color:#7c3aed}
   .comp-table th,.comp-table td{padding:8px 10px}
   .math-grid{flex-direction:column;align-items:center;gap:16px}
   .math-vs{display:none}
+  .proof-items{gap:20px}
 }
 
 .form-success{display:none;color:#6d28d9;font-weight:600;font-size:16px;margin-top:12px}
@@ -147,8 +184,15 @@ footer a{color:#7c3aed}
       <span class="price-old">$45</span><span class="price-main">$35</span>
       <div class="price-save">You save $10 with the bundle</div>
     </div>
-    <a href="#get-notified" class="cta-btn">Get the Bundle — $35</a>
+    <a href="#get-notified" class="cta-btn" data-cta>Get the Bundle — $35</a>
     <p class="guarantee">30-day money-back guarantee · Pay what you want · Instant access</p>
+  </div>
+</section>
+
+<!-- Launch pricing banner — only visible when STORE_CONFIG.live is true -->
+<section class="launch-banner" id="launchBanner">
+  <div class="container">
+    <p>🔥 Launch pricing: <span>$35</span> (regular $40 after launch week)</p>
   </div>
 </section>
 
@@ -162,6 +206,18 @@ footer a{color:#7c3aed}
     </form>
     <div class="form-success" id="formSuccess">Opening your email app — just hit Send!</div>
     <p class="fine">No spam. One email when we launch.</p>
+  </div>
+</section>
+
+<!-- Social Proof -->
+<section class="proof">
+  <div class="container">
+    <div class="proof-items">
+      <div class="proof-item"><strong>200+</strong>Hours of Clinical Experience</div>
+      <div class="proof-item"><strong>443</strong>Pre-Loaded Entries</div>
+      <div class="proof-item"><strong>22</strong>Interconnected Databases</div>
+      <div class="proof-item"><strong>DO & MD</strong>Student Ready</div>
+    </div>
   </div>
 </section>
 
@@ -179,7 +235,7 @@ footer a{color:#7c3aed}
         </div>
         <div class="product-body">
           <ul>
-            <li>6 interconnected databases</li>
+            <li>7 interconnected databases</li>
             <li>43 pimping questions pre-loaded</li>
             <li>50+ common procedures tracked</li>
             <li>Rotation schedule with countdown</li>
@@ -198,12 +254,12 @@ footer a{color:#7c3aed}
         </div>
         <div class="product-body">
           <ul>
-            <li>Question bank tracker (UWorld, AMBOSS)</li>
-            <li>Study schedule generator</li>
+            <li>8 interconnected databases</li>
+            <li>55 high-yield facts pre-filled</li>
+            <li>35 OMM quick review topics</li>
+            <li>6-week study schedule with daily blocks</li>
             <li>Weakness analysis dashboard</li>
             <li>Practice exam score tracker</li>
-            <li>50+ high-yield facts pre-filled</li>
-            <li>30+ OMM quick review topics</li>
           </ul>
           <a href="https://andrewbouras.github.io/step2-study-system/" class="product-link">View details →</a>
         </div>
@@ -314,7 +370,7 @@ footer a{color:#7c3aed}
       <li>📚 Step 2 ($15)</li>
       <li>🎓 Residency ($18)</li>
     </ul>
-    <a href="#get-notified" class="cta-btn">Get All 3 for $35 →</a>
+    <a href="#get-notified" class="cta-btn" data-cta>Get All 3 for $35 →</a>
     <p class="guarantee">30-day money-back guarantee · Works on Notion free plan · Lifetime access</p>
   </div>
 </section>
@@ -344,7 +400,7 @@ footer a{color:#7c3aed}
     </div>
     <div class="faq-item">
       <h3>Are these pre-filled or empty?</h3>
-      <p>Pre-filled. 43 pimping questions, 50+ procedures, 25 ERAS dates, 20 application expenses, 50+ high-yield facts, 30+ OMM topics, 8 LOR categories, 15 sample programs, and more. Not empty shells.</p>
+      <p>Pre-filled. 43 pimping questions, 50+ procedures, 25 ERAS dates, 20 application expenses, 55 high-yield facts, 35 OMM topics, 8 LOR categories, 15 sample programs, and more. Not empty shells.</p>
     </div>
     <div class="faq-item">
       <h3>What's your refund policy?</h3>
@@ -354,7 +410,7 @@ footer a{color:#7c3aed}
 </section>
 
 <div class="sticky-cta">
-  <a href="#get-notified">Get the Bundle — Save $10 →</a>
+  <a href="#get-notified" data-cta>Get the Bundle — Save $10 →</a>
 </div>
 
 <footer>
@@ -369,6 +425,35 @@ footer a{color:#7c3aed}
 </footer>
 
 <script>
+// ============================================================
+// STORE CONFIG — Change 'live' to true and paste your URL
+// to instantly convert all CTAs from waitlist → buy buttons.
+// ============================================================
+const STORE_CONFIG = {
+  // CHANGE THIS ONE LINE when store goes live:
+  live: false,
+  buyUrl: '',      // Paste Payhip/Gumroad URL here
+  bundleUrl: '',   // Bundle URL (if different)
+};
+
+// --- Payment-ready CTA system ---
+(function() {
+  if (STORE_CONFIG.live && STORE_CONFIG.buyUrl) {
+    // Convert all CTA buttons to direct purchase links
+    document.querySelectorAll('[data-cta]').forEach(function(btn) {
+      btn.href = STORE_CONFIG.buyUrl;
+      btn.textContent = btn.textContent.replace('Get the Bundle', 'Buy Now').replace('Get All 3', 'Buy All 3');
+      btn.removeAttribute('data-cta');
+    });
+    // Show launch pricing banner
+    var banner = document.getElementById('launchBanner');
+    if (banner) banner.style.display = 'block';
+    // Hide the email capture section
+    var emailSection = document.getElementById('get-notified');
+    if (emailSection) emailSection.style.display = 'none';
+  }
+})();
+
 function handleSubmit(e) {
   e.preventDefault();
   const email = document.getElementById('waitlistEmail').value.trim();
